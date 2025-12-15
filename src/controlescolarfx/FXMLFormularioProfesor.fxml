@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="474.0" prefWidth="606.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/8" fx:controller="controlescolarfx.FXMLFormularioProfesorController">
+   <children>
+      <Pane layoutY="-6.0" prefHeight="65.0" prefWidth="606.0" style="-fx-background-color: #007515;" />
+      <Label layoutX="14.0" layoutY="77.0" text="No. de Personal:" />
+      <TextField fx:id="tfNoPersonal" layoutX="14.0" layoutY="113.0" promptText="user0001" />
+      <Label layoutX="14.0" layoutY="155.0" text="Nombre:" />
+      <TextField fx:id="tfNombre" layoutX="14.0" layoutY="175.0" promptText="Christian" />
+      <Label layoutX="199.0" layoutY="155.0" text="Apellido Paterno:" />
+      <TextField fx:id="tfApellidoPaterno" layoutX="199.0" layoutY="175.0" promptText="Julián" />
+      <Label layoutX="379.0" layoutY="155.0" text="Apellido Materno:" />
+      <TextField fx:id="tfApellidoMaterno" layoutX="379.0" layoutY="175.0" promptText="Jiménez" />
+      <Label layoutX="14.0" layoutY="234.0" text="Fecha de Nacimiento:" />
+      <Label layoutX="199.0" layoutY="234.0" text="Fecha de Contratación:" />
+      <DatePicker fx:id="dpFechaNacimiento" layoutX="14.0" layoutY="260.0" prefHeight="25.0" prefWidth="149.0" promptText="dd/mm/yyyy" />
+      <DatePicker fx:id="dpFechaContratacion" layoutX="199.0" layoutY="260.0" prefHeight="25.0" prefWidth="149.0" promptText="dd/mm/yyyy" />
+      <Label layoutX="14.0" layoutY="311.0" text="Contraseña de acceso:" />
+      <TextField fx:id="tfContrasenia" layoutX="14.0" layoutY="337.0" promptText="*******" />
+      <Label layoutX="199.0" layoutY="311.0" text="Rol en el sistema:" />
+      <ComboBox fx:id="cbRol" layoutX="199.0" layoutY="337.0" prefWidth="150.0" />
+      <Button layoutX="379.0" layoutY="426.0" mnemonicParsing="false" onAction="#clicCancelar" text="Cancelar" />
+      <Button layoutX="487.0" layoutY="426.0" mnemonicParsing="false" onAction="#clicGuardar" text="Guardar" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="450.0" prefWidth="750.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlescolarfx.FXMLAdministracionProfesoresController">
+   <children>
+      <Pane prefHeight="65.0" prefWidth="750.0" style="-fx-background-color: #f3f3f3;" />
+      <TextField fx:id="tfBusqueda" layoutX="37.0" layoutY="78.0" promptText="Buscar profesor" />
+      <Button layoutX="284.0" layoutY="78.0" mnemonicParsing="false" onAction="#clicRegistrar" text="Registrar" />
+      <Button layoutX="374.0" layoutY="78.0" mnemonicParsing="false" onAction="#ClicEditar" text="Editar" />
+      <Button layoutX="445.0" layoutY="78.0" mnemonicParsing="false" onAction="#eliminar" text="Eliminar" />
+      <TableView fx:id="tvProfesores" layoutX="37.0" layoutY="141.0" prefHeight="276.0" prefWidth="678.0">
+        <columns>
+          <TableColumn fx:id="colNoPersonal" prefWidth="113.0" text="Num. de Personal" />
+          <TableColumn fx:id="colNombre" prefWidth="84.0" text="Nombre" />
+            <TableColumn fx:id="colApPaterno" prefWidth="129.0" text="Apellido Paterno" />
+            <TableColumn fx:id="colApMaterno" prefWidth="138.0" text="Apellido Materno" />
+            <TableColumn fx:id="colFechaContratacion" minWidth="3.0" prefWidth="139.0" text="Fecha de Contratación" />
+            <TableColumn fx:id="colRol" minWidth="0.0" prefWidth="74.0" text="Rol" />
+        </columns>
+      </TableView>
+      <Button layoutX="219.0" layoutY="78.0" mnemonicParsing="false" onAction="#clicFoto" text="Foto" />
+   </children>
+</AnchorPane>

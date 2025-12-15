@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/8" fx:controller="controlescolarfx.FXMLFotoProfesorController">
+   <children>
+      <ImageView fx:id="ivFotoProfesor" fitHeight="150.0" fitWidth="200.0" layoutX="200.0" layoutY="50.0" pickOnBounds="true" preserveRatio="true" />
+      <Button layoutX="249.0" layoutY="237.0" mnemonicParsing="false" onAction="#clicSeleccionarFoto" text="Seleccionar foto" />
+      <Button layoutX="484.0" layoutY="344.0" mnemonicParsing="false" onAction="#clicGuardarFoto" prefHeight="25.0" prefWidth="74.0" text="Guardar" />
+   </children>
+</AnchorPane>

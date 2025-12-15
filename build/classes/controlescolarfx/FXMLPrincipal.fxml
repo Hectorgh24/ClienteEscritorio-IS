@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controlescolarfx.FXMLPrincipalController">
+   <children>
+      <Pane prefHeight="69.0" prefWidth="600.0" style="-fx-background-color: #03089e;">
+         <children>
+            <Label fx:id="lbRol" layoutX="33.0" layoutY="24.0" text="Rol: Administrador" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="15.0" />
+               </font>
+            </Label>
+            <Button fx:id="btnCerrarSesion" layoutX="499.0" layoutY="22.0" mnemonicParsing="false" onAction="#clickCerrarSesion" style="-fx-background-color: #03089e;" text="Cerrar Sesión" textFill="WHITE">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+            <Button layoutX="362.0" layoutY="22.0" mnemonicParsing="false" onAction="#clicAdminProfesores" style="-fx-background-color: #03089e;" text="Administrar Profesores" textFill="WHITE">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Button>
+         </children>
+      </Pane>
+      <Label layoutX="31.0" layoutY="91.0" text="Bienvenido(a)">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbNombreUsuario" layoutX="31.0" layoutY="116.0" text="Christian Julián Jiménez">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lbNumPersonal" layoutX="31.0" layoutY="147.0" text="No. de personal chjulian13" textFill="#6f6e6e">
+         <font>
+            <Font size="10.0" />
+         </font>
+      </Label>
+   </children>
+   <cursor>
+      <Cursor fx:constant="DEFAULT" />
+   </cursor>
+</AnchorPane>
